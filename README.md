@@ -1,5 +1,5 @@
 # 📊 Análisis del Comportamiento de Compra del Cliente
-**Stack Tecnológico:** Python, SQL (SQL Server / PostgreSQL), Power BI, Gamma
+**Stack Tecnológico:** Python, SQL, Power BI, Gamma
 ---
 
 ## 📝 Descripción General
